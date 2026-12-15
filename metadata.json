@@ -1,0 +1,6 @@
+{
+  "name": "dirty",
+  "description": "Dot-matrix clock and 3D icon Android launcher",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
